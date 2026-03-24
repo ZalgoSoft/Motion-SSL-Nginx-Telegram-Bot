@@ -1,0 +1,4 @@
+#on boot
+screen -dmS motiontgbot bash /etc/motion/bot.sh
+screen -dmS sendqueue bash /etc/motion/senddaemon.sh
+

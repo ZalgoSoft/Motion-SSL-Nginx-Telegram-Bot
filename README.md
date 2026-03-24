@@ -65,14 +65,20 @@ Finally.
 * Do remember HTTP BASIC AUTH has no official logout capability or session timout. You may write your own auth mechanism according your fantasy.
 * Pay attension to "rm" directives in scripts, you may remove or put them back to delete already sended media and save disk space.
 
-![restartservice.png](restartservice.png)
 
-![statusbot.png](statusbot.png)
 
-![fullstream.png](fullstream.png)
+Update to V2:
 
-![actions.png](actions.png)
+* Allow to run system command: ffmpeg , systemctl , /etc/motion/ptz_control , /etc/motion/grabvideoondemand.sh 
 
-![401.png](401.png)
+* Compile ptz_control binary with gcc ang pigdio library in ptz directory
+cd ptz
+make
 
-![auth.png](auth.png)
+* make directory:
+
+`mkdir /var/lib/motion/tosend/`
+
+`chown motion:motion /var/lib/motion/tosend/`
+
+
